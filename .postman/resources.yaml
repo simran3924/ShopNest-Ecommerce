@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 768b5d03-b73b-4de5-894d-97c364e0ebdb
+
+cloudResources:
+  collections:
+    ../postman/collections/ShopNest - MERN Copy: e35d3837-b90f-41c8-b2ec-3957acd89c8e
+
+# All resources in the `postman/` folder are automatically registered in Local View.
+# Point to additional files outside the `postman/` folder to register them individually. Example:
+#localResources:
+#  collections:
+#    - ../tests/E2E Test Collection/

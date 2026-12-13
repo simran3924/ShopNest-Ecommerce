@@ -1,0 +1,4 @@
+name: ShopNest Local
+values:
+  - key: endpoint
+    value: ''
